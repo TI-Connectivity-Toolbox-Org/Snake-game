@@ -1,0 +1,7 @@
+{
+  "name":"Snake",
+  "description":"Yep, that's right. It's the snake game",
+  "version": "V1.0.0",
+  "iconPath": "",
+  "supportedOS": {"windows": "TinySnake.x64.exe"}
+}
